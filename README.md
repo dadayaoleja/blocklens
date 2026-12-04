@@ -2,6 +2,8 @@
 
 Офлайн-просмотрщик схем Minecraft Java Edition для Windows. Открывает постройки в 3D, позволяет вращать, приближать, смотреть по слоям и закреплять схемы в локальной библиотеке.
 
+![Скриншот BlockLens](docs/screenshot.png)
+
 ## Сборка
 
 Нужны Windows x64, Rust stable (MSVC), Microsoft C++ Build Tools, WebView2 Runtime и Node.js для тестов.
